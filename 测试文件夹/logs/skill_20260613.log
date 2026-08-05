@@ -1,0 +1,172 @@
+2026-06-13 00:05:00,307 - WARNING - SCAN QR CODE TO LOGIN
+2026-06-13 00:12:02,279 - INFO - 登录态有效。
+2026-06-13 00:12:02,503 - INFO - 开始搜索关键词: 后端面经
+2026-06-13 00:12:17,771 - WARNING - 搜索框操作失败，尝试直接跳转 URL。
+2026-06-13 00:12:23,938 - INFO - 正在滚动加载第 1 页...
+2026-06-13 00:12:31,549 - INFO - 正在滚动加载第 2 页...
+2026-06-13 00:12:37,646 - WARNING - 未检测到新笔记加载，可能已到底。
+2026-06-13 00:12:37,662 - WARNING - 未发现符合条件的笔记。
+2026-06-13 00:14:08,717 - INFO - 搜索关键词: 后端面经
+2026-06-13 00:14:15,174 - INFO - 正在滚动加载第 1 页...
+2026-06-13 00:14:21,470 - INFO - 正在滚动加载第 2 页...
+2026-06-13 00:14:28,857 - INFO - 正在滚动加载第 3 页...
+2026-06-13 00:14:38,230 - INFO - 正在滚动加载第 4 页...
+2026-06-13 00:14:45,943 - INFO - 正在滚动加载第 5 页...
+2026-06-13 00:14:52,806 - WARNING - 未发现符合条件的笔记。
+2026-06-13 00:16:43,615 - INFO - 搜索关键词: 后端面经
+2026-06-13 00:16:55,141 - INFO - 加载中... 第 1 页
+2026-06-13 00:17:07,791 - INFO - 加载中... 第 2 页
+2026-06-13 00:17:20,438 - INFO - 加载中... 第 3 页
+2026-06-13 00:17:33,116 - INFO - 加载中... 第 4 页
+2026-06-13 00:17:45,751 - INFO - 加载中... 第 5 页
+2026-06-13 00:17:56,899 - WARNING - 最终扫描未发现任何有效笔记 ID。
+2026-06-13 00:23:40,223 - INFO - 搜索关键词: 后端面经
+2026-06-13 00:23:51,600 - INFO - 加载中... 第 1 页
+2026-06-13 00:24:02,725 - INFO - 已保存页面快照至 debug_后端面经.html
+2026-06-13 00:24:02,728 - INFO - 加载中... 第 2 页
+2026-06-13 00:24:16,919 - INFO - 加载中... 第 3 页
+2026-06-13 00:24:28,075 - INFO - 加载中... 第 4 页
+2026-06-13 00:24:40,739 - INFO - 加载中... 第 5 页
+2026-06-13 00:24:51,884 - WARNING - 最终扫描未发现任何有效笔记 ID。
+2026-06-13 00:27:22,914 - INFO - 搜索关键词: 后端面经
+2026-06-13 00:27:23,215 - INFO - Intercepted API: https://as.xiaohongshu.com/api/sec/v1/ds
+2026-06-13 00:27:23,733 - INFO - Intercepted API: https://as.xiaohongshu.com/api/p/pj
+2026-06-13 00:27:23,901 - INFO - Intercepted API: https://as.xiaohongshu.com/api/sec/v1/scripting
+2026-06-13 00:27:23,905 - INFO - Intercepted API: https://as.xiaohongshu.com/api/sec/v1/sbtsource
+2026-06-13 00:27:23,906 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/redcaptcha/v2/getconfig
+2026-06-13 00:27:24,204 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/system/config
+2026-06-13 00:27:24,238 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v2/user/me
+2026-06-13 00:27:24,243 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/zones
+2026-06-13 00:27:24,245 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/board/user
+2026-06-13 00:27:24,248 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v2/user/me
+2026-06-13 00:27:24,271 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,271 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,272 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,272 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,273 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,309 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,309 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,310 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,311 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,311 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,312 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,313 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,314 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,314 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,316 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,339 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,351 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:27:24,402 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,427 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/login/qrcode/create
+2026-06-13 00:27:24,432 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/search/recommend
+2026-06-13 00:27:24,439 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:27:24,440 - INFO - API Keys: ['data', 'code', 'success', 'msg']
+2026-06-13 00:27:24,440 - INFO - Data Keys: ['search_cpl_id', 'word_request_id', 'sug_items']
+2026-06-13 00:27:24,451 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:24,488 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:25,017 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:27:26,573 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:26,963 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:27,184 - INFO - Intercepted API: https://as.xiaohongshu.com/api/sec/v1/shield/webprofile
+2026-06-13 00:27:28,639 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:28,961 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:27:30,700 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:31,800 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:27:32,217 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:27:32,762 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:34,349 - INFO - 加载中... 第 1 页
+2026-06-13 00:27:34,836 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:36,559 - INFO - Intercepted API: https://as.xiaohongshu.com/api/sec/v1/shield/webprofile
+2026-06-13 00:27:36,905 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:38,979 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:41,048 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:41,971 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:27:43,112 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:45,187 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:45,496 - INFO - 已保存页面快照至 debug_后端面经.html
+2026-06-13 00:27:45,500 - INFO - 加载中... 第 2 页
+2026-06-13 00:27:47,262 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:49,322 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:51,400 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:53,472 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:54,394 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:27:55,530 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:56,658 - INFO - 加载中... 第 3 页
+2026-06-13 00:27:57,600 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:27:59,668 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:01,733 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:02,668 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:28:03,806 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:05,871 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:07,746 - INFO - 加载中... 第 4 页
+2026-06-13 00:28:07,941 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:08,867 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:28:10,009 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:12,082 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:14,147 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:16,213 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:18,285 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:20,349 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:21,980 - INFO - 加载中... 第 5 页
+2026-06-13 00:28:22,427 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:24,372 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:28:24,530 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:26,633 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:28,694 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:30,760 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:32,831 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:28:33,148 - WARNING - 最终扫描未发现任何有效笔记 ID。
+2026-06-13 00:30:02,777 - INFO - 搜索关键词: 后端面经
+2026-06-13 00:30:03,052 - INFO - Intercepted API: https://as.xiaohongshu.com/api/sec/v1/ds
+2026-06-13 00:30:03,579 - INFO - Intercepted API: https://as.xiaohongshu.com/api/p/pj
+2026-06-13 00:30:03,580 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/redcaptcha/v2/getconfig
+2026-06-13 00:30:03,587 - INFO - Intercepted API: https://as.xiaohongshu.com/api/sec/v1/sbtsource
+2026-06-13 00:30:03,592 - INFO - Intercepted API: https://as.xiaohongshu.com/api/sec/v1/scripting
+2026-06-13 00:30:03,999 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v2/user/me
+2026-06-13 00:30:04,002 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/zones
+2026-06-13 00:30:04,003 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/system/config
+2026-06-13 00:30:04,004 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v2/user/me
+2026-06-13 00:30:04,006 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/board/user
+2026-06-13 00:30:04,077 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,078 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,079 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,080 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,081 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,081 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,082 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,082 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,082 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,084 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,085 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,085 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,086 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,086 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,134 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:04,135 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:04,135 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:04,136 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:04,137 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,141 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,168 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:04,245 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/login/qrcode/create
+2026-06-13 00:30:04,250 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,255 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/sns/web/v1/search/recommend
+2026-06-13 00:30:04,264 - INFO - API Keys: ['code', 'success', 'msg', 'data']
+2026-06-13 00:30:04,264 - INFO - Data Keys: ['search_cpl_id', 'word_request_id', 'sug_items']
+2026-06-13 00:30:04,266 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:04,274 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:04,276 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:04,276 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:04,276 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:04,293 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:30:04,856 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:06,345 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:30:06,794 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:07,029 - INFO - Intercepted API: https://as.xiaohongshu.com/api/sec/v1/shield/webprofile
+2026-06-13 00:30:08,393 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:30:08,794 - INFO - Intercepted API: https://t2.xiaohongshu.com/api/v2/collect
+2026-06-13 00:30:10,447 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:30:11,406 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:11,580 - INFO - Intercepted API: https://apm-fe.xiaohongshu.com/api/data
+2026-06-13 00:30:12,496 - INFO - Intercepted API: https://edith.xiaohongshu.com/api/qrcode/userinfo
+2026-06-13 00:30:14,195 - INFO - 加载中... 第 1 页

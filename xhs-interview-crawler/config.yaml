@@ -1,0 +1,15 @@
+# Default Configuration for XHS Interview Crawler
+keywords: ["面经", "校招面经", "实习面经"]
+max_pages_per_keyword: 5
+daily_run_time: "08:00"
+proxy_enabled: false
+proxy_list: []
+request_interval_seconds: [3, 6]
+headless: false
+storage_state_path: "auth.json"
+data_raw_dir: "data/raw"
+knowledge_md_dir: "data/knowledge"
+images_dir: "images"
+ocr_enabled: false
+company_dict_path: "company_keywords.json"
+log_level: "INFO"

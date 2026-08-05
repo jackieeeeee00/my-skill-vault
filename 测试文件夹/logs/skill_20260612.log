@@ -1,0 +1,19 @@
+2026-06-12 20:00:23,535 - INFO - Initializing Crawler Skill...
+2026-06-12 20:00:24,830 - ERROR - Skill execution failed
+Traceback (most recent call last):
+  File "C:\Users\zaxsc\Desktop\jk\code\my-skill-vault\xhs-interview-crawler\scripts\run.py", line 293, in main_async
+    await bot.init()
+  File "C:\Users\zaxsc\Desktop\jk\code\my-skill-vault\xhs-interview-crawler\scripts\run.py", line 62, in init
+    stealth(page)
+TypeError: 'module' object is not callable
+2026-06-12 20:01:27,471 - INFO - Initializing Crawler Skill...
+2026-06-12 20:01:28,831 - WARNING - Could not apply stealth_sync: cannot import name 'stealth_sync' from 'playwright_stealth' (C:\Users\zaxsc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\playwright_stealth\__init__.py)
+2026-06-12 20:01:36,543 - INFO - Session verified and active.
+2026-06-12 20:01:36,725 - ERROR - Skill execution failed
+Traceback (most recent call last):
+  File "C:\Users\zaxsc\Desktop\jk\code\my-skill-vault\xhs-interview-crawler\scripts\run.py", line 301, in main_async
+    notes = await bot.fetch_notes(config['keywords'], config['max_pages_per_keyword'])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zaxsc\Desktop\jk\code\my-skill-vault\xhs-interview-crawler\scripts\run.py", line 102, in fetch_notes
+    stealth(page)
+TypeError: 'module' object is not callable

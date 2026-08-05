@@ -1,0 +1,8 @@
+playwright
+playwright-stealth
+pyyaml
+beautifulsoup4
+aiohttp
+aiofiles
+python-dateutil
+# paddleocr  # Optional: user can install if needed
